@@ -4,7 +4,7 @@ const pool = require('./db');
 const app = express();
 app.use(express.json());
 
-// middleware logging
+// middleware logging 
 app.use((req, res, next) => {
   console.log(`${req.method} ${req.url} - ${new Date().toISOString()}`);
   next();
